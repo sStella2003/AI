@@ -1,0 +1,51 @@
+How to Get Accurate AI Responses
+
+
+1. Stop Treating It Like a Search Engine
+
+LLMs don’t know facts; they predict patterns in language. 
+
+2. Roleplay for Precision
+
+Eg: You’re a financial advisor explaining stock options to a beginner. Keep it jargon-free.
+
+3. Break Tasks Down
+
+Instead of:  "Write a detailed guide on personal finance,"
+Try:  
+"List key topics for a beginner finance course."
+"Draft a 4-week curriculum." 
+"Write Week 1’s lesson in a conversational style."
+
+4. Force Logical Reasoning
+
+"Walk me through your reasoning step-by-step before answering."
+
+5. Explore Multiple Paths
+
+"Give me 3 approaches to this problem, with pros/cons for each."
+
+6. Shared Understanding 
+
+Here’s my goal: [X]. Summarize what you think I need, and suggest improvements. 
+
+7. Combat Overconfidence 
+
+Eg: Am I correct that [X], or could [Y] be true? Explain why/why not.  
+
+8. You Can Use Domain Translation
+
+Explain quantum computing using pizza toppings.
+Give me 5 analogies for blockchain.
+
+Advanced Tricks
+
+Socratic Prompting: "Ask me questions to help me solve this myself."
+Lazy Prompting: Paste raw data (e.g., an error log) and let the AI infer the task.  
+Custom Commands: Save repetitive instructions (e.g., "Always format lists in bullet points").  
+
+Final Tip: Mind the Context Window 
+
+The AI’s memory is limited. For long chats, periodically ask: "Summarize key points so far."
+
+
